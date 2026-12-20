@@ -12,8 +12,17 @@ To write a Python program that defines a function which accepts two values and r
 
 ## 🧾 Program
 
-Add code Here
+def result(a, b):
+    mod = a % b
+    print(mod)
+
+x = int(input("Enter first number: "))
+y = int(input("Enter second number: "))
+result(x, y)
 
 ## Output
-
+Enter first number: 17
+Enter second number: 5
+2
 ## Result
+The program defined a function result that takes two values and finds the remainder of their division using the % operator. For the inputs 17 and 5, the output was 2, since 17 = 5 × 3 + 2. Thus, the program was executed successfully and the output was verified.

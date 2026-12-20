@@ -10,8 +10,11 @@ To write a Python program to convert the number **16** into its **binary represe
 
 ## 🧾 Program
 
-Add Code Here
+a = 16
+b = bin(a)
+print(b)
 
 ## Output
-
+0b10000
 ## Result
+The program converted the decimal number 16 into its binary form using the built-in bin() function. The output 0b10000 is shown with the 0b prefix, which marks the value as a binary number. The digits 10000 are the binary equivalent of 16 (1×2⁴ = 16). Thus, the program was executed successfully and the output was verified.
